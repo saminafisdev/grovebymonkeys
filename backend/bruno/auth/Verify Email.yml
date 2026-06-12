@@ -1,0 +1,24 @@
+info:
+  name: Verify Email
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{auth_url}}/email/verify"
+  headers:
+    - name: X-Session-Token
+      value: r6g7bmz6k187szuedgp1y5kw207xhwl5
+  body:
+    type: json
+    data: |-
+      {
+        "key": "XLPQ-FKLT"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

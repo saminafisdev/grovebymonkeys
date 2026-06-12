@@ -1,0 +1,6 @@
+name: local
+variables:
+  - name: base_url
+    value: http://localhost:8000
+  - name: auth_url
+    value: http://localhost:8000/_allauth/app/v1/auth

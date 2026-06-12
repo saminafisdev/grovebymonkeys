@@ -1,0 +1,18 @@
+info:
+  name: Get all posts
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{base_url}}/posts/"
+  headers:
+    - name: X-Session-Token
+      value: 0vecl3csutgq0swxfoopq9l48fagaao9
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
